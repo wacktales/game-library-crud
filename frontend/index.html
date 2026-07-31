@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Game Library</h1>
+
+<form id="gameForm">
+    <input type="text" id="title" placeholder="Title" required>
+    <input type="text" id="developer" placeholder="Developer" required>
+
+    <input type="text" id="platform" placeholder="Platform" list="platforms" required>
+    <datalist id="platforms">
+        <option value="PC">
+        <option value="PlayStation 5">
+        <option value="PlayStation 4">
+        <option value="Xbox Series X">
+        <option value="Xbox One">
+        <option value="Nintendo Switch">
+        <option value="Steam Deck">
+        <option value="Mobile">
+    </datalist>
+
+    <input type="text" id="genre" placeholder="Genre" list="genres" required>
+    <datalist id="genres">
+        <option value="Action">
+        <option value="Adventure">
+        <option value="RPG">
+        <option value="FPS">
+        <option value="Sandbox">
+        <option value="Open World">
+        <option value="Strategy">
+        <option value="Simulation">
+        <option value="Survival">
+        <option value="Puzzle">
+        <option value="Horror">
+        <option value="Sports">
+        <option value="Racing">
+    </datalist>    
+    
+    <input type="text" id="status" placeholder="Status" list="statuses" required>
+    <datalist id="statuses">
+        <option value="Playing">
+        <option value="Completed">
+        <option value="Wishlist">
+        <option value="Dropped">
+        <option value="On Hold">
+        <option value="Not Started">
+        <option value="100% Completed">
+    </datalist>
+
+    <button type="submit">Add Game</button>
+</form>
+
+<hr>
+
+<div id="games"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

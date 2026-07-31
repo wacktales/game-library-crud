@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #121212;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #7C3AED;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+form {
+    background: #1E1E1E;
+    padding: 20px;
+    border-radius: 12px;
+    display: grid;
+    gap: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 15px rgba(124, 58, 237, 0.25);
+}
+
+input {
+    background: #2A2A2A;
+    color: white;
+    border: 1px solid #444;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #999;
+}
+
+.game {
+    background: #1E1E1E;
+    border-left: 6px solid #7C3AED;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 0 10px rgba(0,0,0,.35);
+    transition: .25s ease;
+}
+
+.game:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(124,58,237,.35);
+}
+
+.game h3 {
+    color: #A78BFA;
+    margin-bottom: 10px;
+}
+
+.game p {
+    margin: 6px 0;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+form button {
+    background: #7C3AED;
+}
+
+form button:hover {
+    background: #6D28D9;
+}
+
+.game button:first-of-type {
+    background: #2563EB;
+    margin-right: 10px;
+}
+
+.game button:first-of-type:hover {
+    background: #1D4ED8;
+}
+
+.game button:last-of-type {
+    background: #DC2626;
+}
+
+.game button:last-of-type:hover {
+    background: #B91C1C;
+}
